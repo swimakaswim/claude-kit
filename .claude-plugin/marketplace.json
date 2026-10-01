@@ -1,0 +1,234 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ali-kit",
+  "description": "Ali's Claude Code building setup. Install ali-kit to get the routing playbook plus every plugin it routes to, each fetched from its original author.",
+  "owner": {
+    "name": "Ali",
+    "url": "https://github.com/swimakaswim"
+  },
+  "allowCrossMarketplaceDependenciesOn": [
+    "claude-plugins-official"
+  ],
+  "plugins": [
+    {
+      "name": "ali-kit",
+      "source": "./plugins/ali-kit",
+      "description": "Start here. The routing playbook (Claude picks the right tool from what you ask for), the /design-review live design check, kw-sync, and every plugin below as dependencies.",
+      "category": "bundle"
+    },
+    {
+      "name": "plain-talk",
+      "source": "./plugins/plain-talk",
+      "description": "Optional. Claude reports progress in plain language: what changed, what works, what's blocked, what's next. No jargon unless it changes a decision.",
+      "category": "communication"
+    },
+    {
+      "name": "compound-engineering",
+      "source": {
+        "source": "github",
+        "repo": "EveryInc/compound-engineering-plugin"
+      },
+      "description": "Every's plan → build → review workflows (ce-plan, ce-work, ce-review), git helpers, and browser testing.",
+      "homepage": "https://github.com/EveryInc/compound-engineering-plugin",
+      "category": "development"
+    },
+    {
+      "name": "compound-knowledge",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/EveryInc/compound-knowledge-plugin.git",
+        "path": "plugins/compound-knowledge"
+      },
+      "description": "Every's knowledge-work loop for strategy docs, briefs and research (kw-plan, kw-work, kw-review).",
+      "homepage": "https://github.com/EveryInc/compound-knowledge-plugin",
+      "category": "productivity"
+    },
+    {
+      "name": "dev-browser",
+      "source": {
+        "source": "github",
+        "repo": "sawyerhood/dev-browser"
+      },
+      "description": "Lets Claude drive a real browser to check a running app.",
+      "homepage": "https://github.com/sawyerhood/dev-browser",
+      "category": "development"
+    },
+    {
+      "name": "agent-browser",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-browser.git",
+        "path": "skills/agent-browser"
+      },
+      "description": "Vercel's browser-automation CLI skill for scripted flows: fill forms, click through, screenshot.",
+      "homepage": "https://github.com/vercel-labs/agent-browser",
+      "category": "development",
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "claude-seo",
+      "source": {
+        "source": "github",
+        "repo": "AgriciDaniel/claude-seo"
+      },
+      "description": "SEO audits, schema, content and AI-search (GEO/AEO) optimization (/seo).",
+      "homepage": "https://github.com/AgriciDaniel/claude-seo",
+      "category": "marketing"
+    },
+    {
+      "name": "claude-ads",
+      "source": {
+        "source": "github",
+        "repo": "AgriciDaniel/claude-ads"
+      },
+      "description": "Paid advertising audits, plans and creative across Google, Meta, LinkedIn, TikTok and more (/ads).",
+      "homepage": "https://github.com/AgriciDaniel/claude-ads",
+      "category": "marketing"
+    },
+    {
+      "name": "supply-chain-risk-auditor",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/trailofbits/skills.git",
+        "path": "plugins/supply-chain-risk-auditor"
+      },
+      "description": "Trail of Bits' check for risky dependencies before you add them.",
+      "homepage": "https://github.com/trailofbits/skills",
+      "category": "security"
+    },
+    {
+      "name": "impeccable",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/pbakaus/impeccable.git",
+        "path": "plugin"
+      },
+      "description": "Design fluency for frontend work: shape, critique, audit, polish, layout, typeset, colorize, animate and more (/impeccable).",
+      "homepage": "https://impeccable.style",
+      "category": "design"
+    },
+    {
+      "name": "superdesign",
+      "source": {
+        "source": "github",
+        "repo": "superdesigndev/superdesign-skill"
+      },
+      "description": "Explore several design directions on the Superdesign canvas before building.",
+      "homepage": "https://superdesign.dev",
+      "category": "design"
+    },
+    {
+      "name": "motion-design",
+      "source": {
+        "source": "github",
+        "repo": "LottieFiles/motion-design-skill"
+      },
+      "description": "LottieFiles' motion principles: timing, easing and choreography for UI animation.",
+      "homepage": "https://github.com/LottieFiles/motion-design-skill",
+      "category": "design",
+      "skills": [
+        "./skills/motion-design"
+      ]
+    },
+    {
+      "name": "extract-design-system",
+      "source": {
+        "source": "github",
+        "repo": "arvindrk/extract-design-system"
+      },
+      "description": "Pulls colors, type and spacing tokens from a reference website to start a design from.",
+      "homepage": "https://github.com/arvindrk/extract-design-system",
+      "category": "design",
+      "skills": [
+        "./skills/extract-design-system"
+      ]
+    },
+    {
+      "name": "humanizer",
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer"
+      },
+      "description": "Rewrites AI-sounding text so it reads like a person wrote it.",
+      "homepage": "https://github.com/blader/humanizer",
+      "category": "writing"
+    },
+    {
+      "name": "openclaudia",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/OpenClaudia/openclaudia-skills.git",
+        "path": "skills"
+      },
+      "description": "Marketing content skills: threads, LinkedIn posts, newsletters, email sequences, content calendars, lead magnets, repurposing.",
+      "homepage": "https://github.com/OpenClaudia/openclaudia-skills",
+      "category": "marketing",
+      "skills": [
+        "./thread-writer",
+        "./linkedin-content",
+        "./newsletter",
+        "./email-sequence",
+        "./content-calendar",
+        "./lead-magnet",
+        "./content-repurposing"
+      ]
+    },
+    {
+      "name": "core-3d-animation",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/freshtechbro/claudedesignskills.git",
+        "path": "plugins/bundles/core-3d-animation"
+      },
+      "description": "Three.js, GSAP ScrollTrigger, React Three Fiber, Framer Motion and Babylon.js skills.",
+      "homepage": "https://github.com/freshtechbro/claudedesignskills",
+      "category": "design"
+    },
+    {
+      "name": "extended-3d-scroll",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/freshtechbro/claudedesignskills.git",
+        "path": "plugins/bundles/extended-3d-scroll"
+      },
+      "description": "A-Frame/WebXR, Barba.js, Locomotive Scroll, PixiJS, PlayCanvas and lightweight 3D effects.",
+      "homepage": "https://github.com/freshtechbro/claudedesignskills",
+      "category": "design"
+    },
+    {
+      "name": "animation-components",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/freshtechbro/claudedesignskills.git",
+        "path": "plugins/bundles/animation-components"
+      },
+      "description": "Anime.js, Lottie, React Spring, scroll-reveal and animated component libraries.",
+      "homepage": "https://github.com/freshtechbro/claudedesignskills",
+      "category": "design"
+    },
+    {
+      "name": "authoring-motion",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/freshtechbro/claudedesignskills.git",
+        "path": "plugins/bundles/authoring-motion"
+      },
+      "description": "Rive, Spline, Blender-to-web and Substance 3D pipelines.",
+      "homepage": "https://github.com/freshtechbro/claudedesignskills",
+      "category": "design"
+    },
+    {
+      "name": "meta-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/freshtechbro/claudedesignskills.git",
+        "path": "plugins/bundles/meta-skills"
+      },
+      "description": "Modern web design and 3D integration patterns that tie the design skills together.",
+      "homepage": "https://github.com/freshtechbro/claudedesignskills",
+      "category": "design"
+    }
+  ]
+}

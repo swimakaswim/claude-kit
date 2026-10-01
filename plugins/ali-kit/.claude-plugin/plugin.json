@@ -1,0 +1,48 @@
+{
+  "name": "ali-kit",
+  "displayName": "Ali's building kit",
+  "description": "Ali's Claude Code building setup in one install: a routing playbook that picks the right skill for each kind of request (design, building, debugging, review, data, marketing, SEO, ads), plus every plugin it routes to.",
+  "author": {
+    "name": "Ali",
+    "url": "https://github.com/swimakaswim"
+  },
+  "homepage": "https://github.com/swimakaswim/claude-kit",
+  "repository": "https://github.com/swimakaswim/claude-kit",
+  "license": "MIT",
+  "keywords": [
+    "bundle",
+    "playbook",
+    "skill-routing",
+    "design",
+    "frontend",
+    "marketing",
+    "seo"
+  ],
+  "dependencies": [
+    "compound-engineering",
+    "compound-knowledge",
+    "dev-browser",
+    "agent-browser",
+    "claude-seo",
+    "claude-ads",
+    "supply-chain-risk-auditor",
+    "impeccable",
+    "superdesign",
+    "motion-design",
+    "extract-design-system",
+    "humanizer",
+    "openclaudia",
+    "core-3d-animation",
+    "extended-3d-scroll",
+    "animation-components",
+    "authoring-motion",
+    "meta-skills",
+    "superpowers@claude-plugins-official",
+    "supabase@claude-plugins-official",
+    "frontend-design@claude-plugins-official",
+    "typescript-lsp@claude-plugins-official",
+    "ralph-loop@claude-plugins-official",
+    "claude-code-setup@claude-plugins-official",
+    "claude-md-management@claude-plugins-official"
+  ]
+}

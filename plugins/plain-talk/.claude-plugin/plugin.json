@@ -1,0 +1,13 @@
+{
+  "name": "plain-talk",
+  "displayName": "Plain talk",
+  "description": "Optional: Claude reports progress in plain language (what changed, what works, what's blocked, what's next) and only brings up technical detail when it changes a decision you need to make.",
+  "author": {
+    "name": "Ali",
+    "url": "https://github.com/swimakaswim"
+  },
+  "homepage": "https://github.com/swimakaswim/claude-kit",
+  "repository": "https://github.com/swimakaswim/claude-kit",
+  "license": "MIT",
+  "keywords": ["communication", "plain-language", "founders", "non-technical"]
+}
