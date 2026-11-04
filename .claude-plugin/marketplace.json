@@ -13,7 +13,7 @@
     {
       "name": "ali-kit",
       "source": "./plugins/ali-kit",
-      "description": "Start here. The routing playbook (Claude picks the right tool from what you ask for), the /design-review live design check, kw-sync, and every plugin below as dependencies.",
+      "description": "Start here. The routing playbook (Claude picks the right tool from what you ask for), the /design-review live design check, kw-sync, ai-mba (learn a subject from its best practitioners and save it as a tested skill), and every plugin below as dependencies.",
       "category": "bundle"
     },
     {

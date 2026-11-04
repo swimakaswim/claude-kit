@@ -44,8 +44,9 @@ claude plugin install plain-talk@ali-kit
 | SEO and AI-search visibility | claude-seo (`/seo`) |
 | Paid ads | claude-ads (`/ads`) |
 | A formal strategy doc or plan | Every's compound-knowledge (`kw-plan`, `kw-work`, `kw-sync`) |
+| "Learn how the best people do X so you can help me with it" | ai-mba: studies the top practitioners' own work, tests what it learned, and saves it as a new skill |
 
-Everything except the playbook, `/design-review` and `kw-sync` installs straight from its original creator, so you get their latest versions and fixes.
+Everything except the playbook, `/design-review`, `kw-sync` and `ai-mba` installs straight from its original creator, so you get their latest versions and fixes.
 
 ## The first time you use some tools
 
@@ -97,4 +98,4 @@ Every plugin here belongs to its creator and installs from their repository:
 [Trail of Bits skills](https://github.com/trailofbits/skills) (CC-BY-SA-4.0) ·
 and plugins from Anthropic's official catalog (Supabase, frontend-design, TypeScript LSP, Ralph loop, Claude Code setup, CLAUDE.md management).
 
-`/design-review` is adapted from [OneRedOak's claude-code-workflows](https://github.com/OneRedOak/claude-code-workflows) (MIT), including its S-Tier design checklist. The playbook, plain-talk and `kw-sync` are mine, MIT licensed (see [LICENSE](LICENSE)).
+`/design-review` is adapted from [OneRedOak's claude-code-workflows](https://github.com/OneRedOak/claude-code-workflows) (MIT), including its S-Tier design checklist. `ai-mba` is Michael Houck's AI MBA field guide from Hockeystick (MIT, see its own `LICENSE.txt`), with a trigger and a short ali-kit section added. The playbook, plain-talk and `kw-sync` are mine, MIT licensed (see [LICENSE](LICENSE)).

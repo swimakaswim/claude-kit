@@ -39,12 +39,17 @@ This playbook tells you which installed skill or plugin to reach for, based on w
 ### Strategy / research / planning docs
 → **kw-plan** / **kw-work** (compound-knowledge), or **kw-sync** to run the whole loop at once. Use these ONLY when the user asks for a formal deliverable doc. If they're exploring ("act as a thought partner", "where's the product at", "what's the value prop", "who's this for", "help me think through"), do NOT run kw-* or produce a templated doc. Think with them directly in prose, grounded in the recent actual work (commits, sessions), and save doc-writing for when they ask for the doc.
 
+### Learn a subject / build up expertise you'll reuse
+- "Learn how the best people do X · study the experts on X · get good at X for me · turn [person]'s essays / talks / book into something you can use · do an AI MBA on X"
+  → **ai-mba**: study the top practitioners' own work, turn it into decision rules, test them before/after, and save the result as a new skill. Nothing gets installed until the user says yes; once it is, offer to add its route to their CLAUDE.md.
+
 ## When several overlap, prefer one (don't run all)
 - **Plan / execute:** code → ce-plan / ce-work; knowledge → kw-plan / kw-work; superpowers is the shared foundation. Don't run ce-* and kw-* on the same task.
 - **Design build:** impeccable / frontend-design are primary; impeccable's sub-commands are targeted passes, not all at once.
 - **Design review:** `/design-review` (live browser) is the pre-merge gate; `/impeccable critique` / `audit` are the code + static-screenshot read.
 - **Browser:** dev-browser or the desktop app's built-in Browser pane to verify a running app; `agent-browser` for scripted flows.
 - **Testing:** `superpowers:test-driven-development` (unit / logic) vs `ce-test-browser` (E2E / browser flows).
+- **Research / new skills:** `ai-mba` when you should *learn* something and keep using it (the output is a tested skill); a research skill such as `deep-research` when the user wants a one-time report to read; `skill-creator` when they already know what a skill should say, or to test / tune an existing one.
 - **Commits:** compound-engineering `ce-commit` / `ce-commit-push-pr`.
 
 ## Model routing for helpers
