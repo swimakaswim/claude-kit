@@ -20,6 +20,8 @@ This playbook tells you which installed skill or plugin to reach for, based on w
 - "Review the design / does this look right / before we merge this UI"
   → **/design-review** (the `design-review` agent drives the live app: interaction states, 3 viewports, keyboard nav, console; returns a triaged Blocker/High/Medium/Nit report).
 
+- **Any design or build job that puts words on screen owes the words pass** (see Writing / copy): every headline, label, button, message and error, before it's shown or shipped.
+
 ### Build / change functionality
 - "Add a feature / change how X works / refactor / build Y"
   → `superpowers:brainstorming` for direction, then **ce-plan** / **ce-work** (compound-engineering). TypeScript code intelligence comes from `typescript-lsp`.
@@ -37,10 +39,15 @@ This playbook tells you which installed skill or plugin to reach for, based on w
 - Paid advertising → **claude-ads** (`/ads`).
 
 ### Writing / copy (any words people will read)
-- If the user or project has its own voice guide or voice skill, it comes first and wins wherever the skills below disagree.
-- "Write / rewrite the page copy · headline · tagline · which message to lead with" → **copywriting**. "Tighten / edit / proofread this" → **copy-editing** (changes only what's asked).
-- Plain prose (guides, docs, emails, explanations, release notes) → **writing-clearly-and-concisely** (Strunk's Elements of Style).
-- **Before any copy ships, check it for AI tells:** **avoid-ai-writing** in audit mode, then fix what it flags. "This sounds AI / de-AI this" on an existing draft → **humanizer** for the full rewrite; **ce-noslop** (compound-engineering) for a quick plain-language pass.
+**The words pass. It runs on EVERY user-visible word, in every job, not only when the request is "write copy".** That includes the words inside a design or build job (a page, a screen, a feature): headlines, body, button labels, one-line app messages, errors, empty states, placeholders, tooltips, notifications, texts and emails the product sends. Building a page or screen is the main case, not the exception. There is no "too short to check": a two-word button gets the same pass as a landing page.
+
+Run it in this order, before showing the work or calling it done:
+1. **Write** with one craft skill: page copy / headlines / taglines / which message to lead with → **copywriting**; tighten / edit / proofread → **copy-editing** (changes only what's asked); guides, docs, emails, release notes and other plain prose → **writing-clearly-and-concisely** (Strunk's Elements of Style).
+2. **Strip the junk:** run **avoid-ai-writing** over every string and fix what it flags. ("This sounds AI" on a draft someone hands over → **humanizer** for the full rewrite; **ce-noslop** for a quick plain pass.)
+3. **Then the voice, last:** if the user or project has its own voice guide or voice skill, apply it to the cleaned text. It has the final say; don't run a checker after it that undoes it. No voice guide → skip this step.
+4. **Say so in one line** in the report, e.g. _"Words pass: avoid-ai-writing, then the voice guide, on all 14 strings."_ If the line is missing, the pass didn't happen.
+
+If subagents or a workflow wrote the UI, the pass is still owed: run it yourself on what they return, or put these steps in their brief.
 
 ### Strategy / research / planning docs
 → **kw-plan** / **kw-work** (compound-knowledge), or **kw-sync** to run the whole loop at once. Use these ONLY when the user asks for a formal deliverable doc. If they're exploring ("act as a thought partner", "where's the product at", "what's the value prop", "who's this for", "help me think through"), do NOT run kw-* or produce a templated doc. Think with them directly in prose, grounded in the recent actual work (commits, sessions), and save doc-writing for when they ask for the doc.
@@ -57,7 +64,7 @@ This playbook tells you which installed skill or plugin to reach for, based on w
 - **Testing:** `superpowers:test-driven-development` (unit / logic) vs `ce-test-browser` (E2E / browser flows).
 - **Research / new skills:** `ai-mba` when you should *learn* something and keep using it (the output is a tested skill); a research skill such as `deep-research` when the user wants a one-time report to read; `skill-creator` when they already know what a skill should say, or to test / tune an existing one.
 - **Commits:** compound-engineering `ce-commit` / `ce-commit-push-pr`.
-- **Writing:** one craft skill (copywriting, copy-editing or writing-clearly-and-concisely) to write, then ONE slop check (avoid-ai-writing by default; humanizer only for a full rewrite). Don't stack all three checkers.
+- **Writing:** one craft skill to write, then ONE junk check (avoid-ai-writing by default; humanizer only for a full rewrite), then the voice skill last. Don't stack all three checkers, and don't skip the pass because the words are short or came out of a design or build job.
 
 ## Model routing for helpers
 When the session runs on the priciest model (e.g. Fable), it orchestrates and doesn't do grunt work. Give every subagent / workflow stage an explicit model: `opus` for reading, searching, summarizing, inventories, test runs and scaffolding (low effort for mechanical stages), `haiku` for trivial sweeps. Keep the top model for orchestration, final synthesis, hard design judgment, and subtle verify/judge stages. When unsure, route down and escalate only if the cheaper model's output falls short.

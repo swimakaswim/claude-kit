@@ -31,7 +31,7 @@ build=0
 printf '%s' "$lc" | grep -Eq '(add (a |the )?feature|implement |build (a|the|out)|refactor|change (how|the) |functionality|fix (it|this|the|a |that|these)|\bbroken\b|not working|new endpoint|migration|database schema)' && build=1
 
 content=0
-printf '%s' "$lc" | grep -Eq '(marketing|go.?to.?market|\bgtm\b|launch (post|email|campaign|plan|sequence|thread)|newsletter|\bthread\b|\btweet|linkedin|email sequence|lead magnet|content (calendar|plan|strategy)|\bseo\b|social post|blog post|repurpose|\bcopy\b|copywriting|headline|tagline|proofread|rewrite (this|the|my)|sounds? (like )?ai|\bslop\b|wording|release notes|announcement)' && content=1
+printf '%s' "$lc" | grep -Eq '(marketing|go.?to.?market|\bgtm\b|launch (post|email|campaign|plan|sequence|thread)|newsletter|\bthread\b|\btweet|linkedin|email sequence|lead magnet|content (calendar|plan|strategy)|\bseo\b|social post|blog post|repurpose|\bcopy\b|copywriting|headline|tagline|proofread|rewrite (this|the|my)|sounds? (like )?ai|\bslop\b|wording|release notes|announcement|button (label|text|copy)|\blabels?\b|microcopy|error message|empty state|placeholder|tooltip|notification|\btoast\b|app (message|text)|subhead|\bcta\b)' && content=1
 
 has_url=0
 printf '%s' "$lc" | grep -Eq 'https?://' && has_url=1
@@ -43,6 +43,7 @@ if [ "$design" -eq 1 ] || [ "$build" -eq 1 ] || [ "$content" -eq 1 ]; then
   if [ "$design" -eq 1 ] && { [ "$has_url" -eq 1 ] || [ "$inspo" -eq 1 ]; }; then
     note="$note Design reference detected: treat it as a STARTING POINT. Run extract-design-system on the URL for tokens and screenshot it with a browser tool, then build (never clone 1:1)."
   fi
+  note="$note Words: this job will put words in front of people. Every user-visible string it creates or changes (headlines, body, button labels, one-line messages, errors, empty states, emails, texts) owes the words pass from the Writing / copy section before you show the work or call it done: craft skill, then avoid-ai-writing to strip the junk, then the voice skill last. No string is too short. End your report with the one-line 'Words pass: ...' note."
   printf '%s\n' "$note"
 fi
 
