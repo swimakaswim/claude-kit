@@ -156,6 +156,42 @@
       "category": "writing"
     },
     {
+      "name": "avoid-ai-writing",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/conorbronsdon/avoid-ai-writing.git",
+        "path": "plugins/avoid-ai-writing"
+      },
+      "description": "Checks a draft for AI writing tells and fixes them. Can flag only, or edit a file in place.",
+      "homepage": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "category": "writing"
+    },
+    {
+      "name": "elements-of-style",
+      "source": {
+        "source": "github",
+        "repo": "obra/the-elements-of-style"
+      },
+      "description": "Strunk's Elements of Style as a writing guide: clear, specific, short prose for anything people read.",
+      "homepage": "https://github.com/obra/the-elements-of-style",
+      "category": "writing"
+    },
+    {
+      "name": "marketing-copy",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/coreyhaines31/marketingskills.git",
+        "path": "skills"
+      },
+      "description": "Corey Haines' copywriting and copy-editing skills: page copy, headlines and tightening existing copy, with AI tells ruled out.",
+      "homepage": "https://github.com/coreyhaines31/marketingskills",
+      "category": "writing",
+      "skills": [
+        "./copywriting",
+        "./copy-editing"
+      ]
+    },
+    {
       "name": "openclaudia",
       "source": {
         "source": "git-subdir",

@@ -31,7 +31,7 @@ build=0
 printf '%s' "$lc" | grep -Eq '(add (a |the )?feature|implement |build (a|the|out)|refactor|change (how|the) |functionality|fix (it|this|the|a |that|these)|\bbroken\b|not working|new endpoint|migration|database schema)' && build=1
 
 content=0
-printf '%s' "$lc" | grep -Eq '(marketing|go.?to.?market|\bgtm\b|launch (post|email|campaign|plan|sequence|thread)|newsletter|\bthread\b|\btweet|linkedin|email sequence|lead magnet|content (calendar|plan|strategy)|\bseo\b|social post|blog post|repurpose)' && content=1
+printf '%s' "$lc" | grep -Eq '(marketing|go.?to.?market|\bgtm\b|launch (post|email|campaign|plan|sequence|thread)|newsletter|\bthread\b|\btweet|linkedin|email sequence|lead magnet|content (calendar|plan|strategy)|\bseo\b|social post|blog post|repurpose|\bcopy\b|copywriting|headline|tagline|proofread|rewrite (this|the|my)|sounds? (like )?ai|\bslop\b|wording|release notes|announcement)' && content=1
 
 has_url=0
 printf '%s' "$lc" | grep -Eq 'https?://' && has_url=1

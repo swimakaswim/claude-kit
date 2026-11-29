@@ -1,6 +1,6 @@
 # ali-kit: my Claude Code building setup, in one install
 
-This is the toolkit I build with in Claude Code: about two dozen plugins for design, building features, debugging, code review, databases, marketing, SEO and ads, **plus the playbook that tells Claude which one to use for what.**
+This is the toolkit I build with in Claude Code: about two dozen plugins for design, building features, debugging, code review, databases, writing, marketing, SEO and ads, **plus the playbook that tells Claude which one to use for what.**
 
 You don't need to learn the tools. Say what you want, like "make this page look better", "this signup form is broken", or "write a launch thread", and Claude picks the right tool and tells you in one line which one it used.
 
@@ -40,7 +40,10 @@ claude plugin install plain-talk@ali-kit
 | Code review, commits, pull requests | `/code-review`, compound-engineering review and commit helpers |
 | Database / Supabase work | the Supabase plugin |
 | A new dependency | Trail of Bits' supply-chain risk check |
-| Posts, threads, newsletters, emails, lead magnets | OpenClaudia's marketing skills, plus humanizer to de-AI drafts |
+| Posts, threads, newsletters, emails, lead magnets | OpenClaudia's marketing skills |
+| Page copy, headlines, "tighten this" | Corey Haines' copywriting and copy-editing skills |
+| Guides, docs, emails, anything in plain prose | Strunk's Elements of Style (`writing-clearly-and-concisely`) |
+| "This sounds like AI" | avoid-ai-writing checks every draft for AI tells before it ships; humanizer does the full rewrite |
 | SEO and AI-search visibility | claude-seo (`/seo`) |
 | Paid ads | claude-ads (`/ads`) |
 | A formal strategy doc or plan | Every's compound-knowledge (`kw-plan`, `kw-work`, `kw-sync`) |
@@ -95,6 +98,9 @@ Every plugin here belongs to its creator and installs from their repository:
 [claude-seo](https://github.com/AgriciDaniel/claude-seo) and [claude-ads](https://github.com/AgriciDaniel/claude-ads) (MIT) ·
 [OpenClaudia skills](https://github.com/OpenClaudia/openclaudia-skills) (MIT) ·
 [humanizer](https://github.com/blader/humanizer) (MIT) ·
+[avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) (MIT) ·
+[The Elements of Style skill](https://github.com/obra/the-elements-of-style) (public-domain text) ·
+[marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT) ·
 [Trail of Bits skills](https://github.com/trailofbits/skills) (CC-BY-SA-4.0) ·
 and plugins from Anthropic's official catalog (Supabase, frontend-design, TypeScript LSP, Ralph loop, Claude Code setup, CLAUDE.md management).
 
